@@ -117,7 +117,6 @@ const sidebarEl1 = `
                     <img src="https://64.media.tumblr.com/33df89a383a78edbade2c6d872e4ecc1/b18aff3ce9323114-08/s250x400/996beaeaacaaee707c01c7d9e2152074fc1e701c.gif">
                     <img src="https://file.garden/aYO424ZX-UqGSAzg/Blinkies/dvds.gif">
                     <img src="https://files.catbox.moe/uq5ss1.gif">
-                    <img src="https://64.media.tumblr.com/f9e08918dd6c5a2003647f806274b47c/64107bd354cd4629-78/s250x400/e3b6ee522d3ed4eebfe23ea59b09b54254cceab6.gif">
                     <img src="https://64.media.tumblr.com/c003cd3ab91ca64675a09cc1f7edceeb/844bbaf950a7e4c2-9a/s250x400/23d5def194361b142d154f7285c2822eff5cddee.gifv">
                     <img src="https://64.media.tumblr.com/f0a39dc7bd69e8afca157b15199b3cf0/cb6b574964496cbb-b5/s250x400/2269d759143fc87e8f31aff1b2cde38c52df7915.gifv">
                     <img src="https://petrapixel.neocities.org/assets/img/blinkies/blinkies/b%20(33).gif">
